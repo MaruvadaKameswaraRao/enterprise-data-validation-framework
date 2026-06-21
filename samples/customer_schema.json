@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CustomerEvent",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["customer_id", "event_type", "event_timestamp", "amount"],
+  "properties": {
+    "customer_id": {"type": "string", "minLength": 1},
+    "event_type": {"type": "string", "enum": ["CREATED", "UPDATED", "PAYMENT"]},
+    "event_timestamp": {"type": "string", "format": "date-time"},
+    "amount": {"type": "number", "minimum": 0},
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  }
+}

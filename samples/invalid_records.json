@@ -1,0 +1,8 @@
+[
+  {
+    "customer_id": "",
+    "event_type": "UNKNOWN",
+    "amount": -10,
+    "unexpected_field": "should fail"
+  }
+]

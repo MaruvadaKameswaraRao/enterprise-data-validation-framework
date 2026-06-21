@@ -1,0 +1,16 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "event_type": "CREATED",
+    "event_timestamp": "2025-01-10T10:15:00Z",
+    "amount": 0,
+    "metadata": {"source": "api"}
+  },
+  {
+    "customer_id": "CUST-002",
+    "event_type": "PAYMENT",
+    "event_timestamp": "2025-01-10T11:20:00Z",
+    "amount": 125.50,
+    "metadata": {"source": "batch"}
+  }
+]
